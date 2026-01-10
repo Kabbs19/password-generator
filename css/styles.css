@@ -27,11 +27,13 @@
     --dark-gray: hsl(30 5% 22%);
     --black: hsl(0 0% 11%); /* #1C1C1C */
     --white: hsl(216 27.8% 92.9%); /* #e8ecf2 */
-    --dark-blue: hsl(215 30.4% 22%); /* #273549 */
+    --dark-blue: hsl(215 27.9% 16.9%); /* #1F2937 */
+    --medium-blue: hsl(215 30.4% 22%); /* #273549 */
     --green: hsl(144 70% 58.2%); /* #4ADF86 */
+    --light-green: hsl(156 71.6% 66.9%); /* #6EE7B7 */
 
     /* Semantic tokens */
-    --bg: var(--dark-blue);
+    --bg: var(--black);
     --fg: var(--white);
     --muted: var(--dark-gray);
     --surface: var(--light-gray);
@@ -79,6 +81,14 @@
     --step-1:  clamp(3.81rem, calc(1.70rem + 1.50vw), 4.50rem); /* h1 */
   }
 
+    hr {
+    border: none;
+    height: 1px;
+    background-color: var(--light-gray);
+    opacity: 0.6;
+    margin: var(--space-6) 0;
+  }
+
 
     }
 
@@ -90,13 +100,15 @@
             --dark-gray: oklch(0.3466 0.0066 67.61);
             --black: oklch(0.226 0 0); /* #1C1C1C */
             --white: oklch(0.942 0.009 258); /* #e8ecf2 */
-            --dark-blue: oklch(0.326 0.04 257); /* #273549 */
+            --dark-blue: oklch(0.278 0.03 257); /* #1F2937 */
+            --medium-blue: oklch(0.326 0.04 257); /* #273549 */
             --green: oklch(0.804 0.178 153); /* #4ADF86 */
+            --light-green: oklch(0.845 0.13 165); /* #6EE7B7 */
         }
   }
 
   [data-theme="dark"] {
-    --bg: var(--dark-blue);
+    --bg: var(--black);
     --fg: var(--white);
     --muted: oklch(0.8067 0.0112 76.58);
     --surface: oklch(0.2315 0.0024 67.7);
@@ -375,26 +387,43 @@
    .card { --flow-space: 0.75em; }
 */
 
-#dealer-hand {
-  border: 2px solid var(--light-blue);
-  border-radius: 20px;
-  padding: var(--space-6);
-  width: 500px;
-}
-
-#player-hand {
-  border: 2px solid var(--green);
-  border-radius: 20px;
-  padding: var(--space-6);
-  width: 500px;
-}
-
-.blue-f {
-  color: var(--light-blue);
-}
-
-.green-f {
-  color: var(--green);
-}
 
 /* Project css */
+
+.dark-blue-bg {
+ background-color: var(--dark-blue);
+}
+
+.green-btn {
+  border: none;
+  border-radius: 5px;
+  background-color: var(--green);
+  color: var(--white);
+  text-shadow: 0.05rem 0.05rem 0.10rem var(--black);
+  font-family: 'Tabular-Bold';
+  padding: var(--space-4) var(--space-6);
+}
+
+.green-btn:hover {
+  background-color: var(--light-green);
+}
+
+#password-one {
+  background-color: var(--medium-blue);
+  font-family: 'Tabular-Medium';
+  color: var(--green);
+  padding: var(--space-2) var(--space-6);
+  border-radius: 5px;
+  width: 300px;
+  text-align:center;
+}
+
+#password-two {
+  background-color: var(--medium-blue);
+  font-family: 'Tabular-Medium';
+  color: var(--green);
+  padding: var(--space-2) var(--space-6);
+  border-radius: 5px;
+  width: 300px;
+  text-align:center;
+}
